@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 56" width="284" height="56" role="img" aria-label="个人主页: honlnk.com">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+  <rect x="1.5" y="1.5" width="281" height="53" rx="11" fill="url(#cBg)" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect x="16" y="12" width="32" height="32" rx="8" fill="#3b82f6" fill-opacity="0.10"/>
+  <g fill="none" stroke="#3b82f6" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="translate(23,19)"><circle cx="9" cy="9" r="7.5"/><polygon points="12.2,5.8 10.3,10.3 5.8,12.2 7.7,7.7"/></g>
+  <text x="58" y="24" class="sans" font-size="11.5" fill="#818b98">个人主页</text>
+  <text x="58" y="42" class="mono" font-size="13" font-weight="600" fill="#1f2328">honlnk.com</text>
+  <text x="266" y="33" text-anchor="end" class="mono" font-size="13" fill="#818b98">↗</text>
+</svg>

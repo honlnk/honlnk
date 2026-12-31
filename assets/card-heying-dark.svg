@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 148" width="432" height="148" role="img" aria-label="HeYing · 鹤影">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#0e131a"/>
+    </linearGradient>
+    <linearGradient id="topGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'SF Mono', Menlo, Monaco, Consolas, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="429" height="145" rx="12" fill="url(#cardBg)" stroke="#2a313c" stroke-width="1.2"/>
+  <rect x="22" y="1.5" width="110" height="2.2" rx="1.1" fill="url(#topGlow)"/>
+
+  <rect x="20" y="20" width="32" height="32" rx="8" fill="#f97316" fill-opacity="0.14"/>
+  <g fill="none" stroke="#f97316" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" transform="translate(27,27)"><rect x="1" y="3" width="16" height="12" rx="2.5"/><path d="M4.5 7h1M8.5 7h1M12.5 7h1M5.5 11h7"/></g>
+
+  <text x="62" y="42" class="sans" font-size="16" font-weight="700" fill="#e6edf3">HeYing · 鹤影</text>
+
+  <rect x="297" y="24" width="115" height="24" rx="12" fill="#19212c" stroke="#2d3746" stroke-width="1"/>
+  <text x="354.5" y="40" text-anchor="middle" class="mono" font-size="11.5" fill="#9ca6b2">GitHub Repo ↗</text>
+
+  <text x="20" y="76" class="sans" font-size="13" fill="#9198a1">仅菜单栏常驻的 macOS 小鹤双拼实时练习副屏助手，</text>
+  <text x="20" y="97" class="sans" font-size="13" fill="#9198a1">提供三栏实时回显与小鹤键位虚拟键盘。</text>
+
+  <line x1="20" y1="112" x2="412" y2="112" stroke="#2a313c" stroke-width="0.8" stroke-opacity="0.65"/>
+  <circle cx="25.5" cy="127.5" r="4.5" fill="#F05138"/>
+  <text x="36" y="132" class="mono" font-size="12" fill="#6e7681">Swift · macOS MenuBar</text>
+  <text x="412" y="132" text-anchor="end" class="mono" font-size="12" fill="#9198a1">macOS 13+</text>
+</svg>
