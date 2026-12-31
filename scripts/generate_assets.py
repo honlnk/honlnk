@@ -336,7 +336,7 @@ def build_terminal_svg(mode: str) -> str:
   <circle cx="66" cy="23" r="6" fill="#27c93f"/>
 
   <!-- Window Title -->
-  <text x="440" y="27.5" text-anchor="middle" class="mono" font-size="12.5" fill="{t['text_secondary']}">honlnk@macbook-pro — zsh · ~/profile</text>
+  <text x="440" y="27.5" text-anchor="middle" class="mono" font-size="12.5" fill="{t['text_secondary']}">honlnk@macbook-air — zsh · ~/profile</text>
 
   <!-- Status Pill -->
   <rect x="708" y="11" width="152" height="24" rx="12" fill="{t['badge_bg']}" stroke="{t['badge_border']}" stroke-width="1"/>
